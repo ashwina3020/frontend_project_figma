@@ -32,4 +32,4 @@ This project is a responsive landing page for JTGeats, a service delivering auth
 
 ## License
 
-This project is for
+This project is for demonstration and educational purposes.
